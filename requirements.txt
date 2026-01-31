@@ -1,4 +1,4 @@
-transformers==4.38.1
+transformers==4.53.0
 torch==2.1.0
 torchvision==0.16.0
 wandb==0.22.2
